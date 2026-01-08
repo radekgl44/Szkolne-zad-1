@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Wisielec - Prosta Wersja</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>Gra w Wisielca</h1>
+        
+        <div class="status">Pozostałe życia: <span id="tries">6</span></div>
+        
+        <canvas id="hangman" width="160" height="200"></canvas>
+        
+        <div id="word"></div>
+
+        <div class="hint-box">
+            <button class="hint-btn" onclick="showHint()" id="hintBtn">💡 Podpowiedź (-1 życie)</button>
+            <div id="hintText" style="margin-top: 5px;"></div>
+        </div>
+
+        <div class="keyboard" id="keyboard"></div>
+
+        <div class="controls">
+            <input type="text" id="letterInput" maxlength="1" placeholder="?">
+            <button onclick="checkGuess()">Sprawdź</button>
+        </div>
+
+        <div style="font-size: 14px; color: #777;">
+            Użyte litery: <span id="usedLetters">-</span>
+        </div>
+
+        <div id="result" class="result"></div>
+        
+        <button onclick="startGame()" style="margin-top: 15px; background-color: #333;">Nowa Gra</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
